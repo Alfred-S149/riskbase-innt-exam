@@ -33,3 +33,11 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 supabase/seed.sql
+
+# AI agent tooling (local only)
+.mcp.json
+.claude/
+.agents/
+CLAUDE.md
+AGENTS.md
+skills-lock.json

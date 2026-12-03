@@ -60,5 +60,5 @@ Same scripts work from the repo root prefixed with `turbo`, e.g. `bun run build`
 
 ## Notes
 
-- Styled with Tailwind v4 + shadcn (base UI, not radix — see AGENTS.md before touching any UI primitives, this is not the shadcn you're used to).
+- Styled with Tailwind v4 + shadcn (Base UI variant, not Radix).
 - If `turbo dev` fails immediately with "Missing devEngines.packageManager or legacy packageManager field", the root `package.json` is missing the `packageManager` field. It has to match whatever's in `bun.lock`.
