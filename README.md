@@ -1,6 +1,7 @@
 # Riskbase
 
 Videogennemgang af projektet
+
 https://github.com/user-attachments/assets/77ef59f4-306e-4dd2-8ab8-70fd970710bd
 
 Riskbase er et værktøj til at screene byggeprojekter og byggegrunde for risici, før man beslutter sig for at købe eller gå videre med dem. Når man vurderer en grund, sidder man typisk med en stak dokumenter: lokalplaner, udbudsmateriale, miljørapporter, geotekniske undersøgelser og så videre. Det tager lang tid at finde de ting, der faktisk betyder noget, og det er let at overse noget.
