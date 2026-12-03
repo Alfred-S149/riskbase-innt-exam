@@ -1,0 +1,47 @@
+[project]
+name = "riskbase-api"
+version = "0.1.0"
+description = "Riskbase AI screening service: extracts, verifies and scores criteria from project documents."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "openai>=1.99.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "psycopg[binary]>=3.2.0",
+    "psycopg-pool>=3.2.0",
+    "httpx>=0.27.0",
+    "pymupdf>=1.25.0",
+    "rapidfuzz>=3.10.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.24.0",
+    "ruff>=0.8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/riskbase_api"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Import from src directly: macOS can flag the editable-install .pth file as hidden, which Python 3.13 skips.
+pythonpath = ["src", "."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src", "tests", "evals"]
+
+[tool.ruff.lint]
+# pycodestyle, pyflakes, isort, pyupgrade, bugbear, simplify, naming, return, comprehension rules
+select = ["E", "F", "I", "UP", "B", "SIM", "N", "RET", "C4", "PTH"]
